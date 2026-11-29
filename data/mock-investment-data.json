@@ -1,30 +1,5 @@
 {
-  "groups": [
-    {
-      "id": "75740654-3cd5-42d5-89a8-6279bdbbcb21",
-      "name": "3조",
-      "code": "1686",
-      "startYear": 2020,
-      "endYear": 2026,
-      "stockKeys": [
-        "005930",
-        "034730"
-      ],
-      "createdAt": 1789802987835
-    },
-    {
-      "id": "81610f5b-dced-4590-82c7-453bf9b00321",
-      "name": "3조",
-      "code": "9546",
-      "startYear": 2020,
-      "endYear": 2026,
-      "stockKeys": [
-        "035420",
-        "055550"
-      ],
-      "createdAt": 1790351074451
-    }
-  ],
+  "groups": [],
   "participants": [
     {
       "id": "a33f1db6-6188-4f36-870a-991d325c3f5d",
@@ -33,15 +8,15 @@
       "profit": 5.2
     },
     {
-      "id": "08b01d6e-0f9c-435e-b56d-c938d7baf849",
-      "nickname": "정현수",
-      "scope": "group:75740654-3cd5-42d5-89a8-6279bdbbcb21",
-      "profit": 0
-    },
-    {
       "id": "d4490e05-c92d-4969-b215-f658566be571",
       "nickname": "가",
       "scope": "weekly:2026-W39",
+      "profit": 0
+    },
+    {
+      "id": "3eae0115-892e-4b01-8207-0837f9b2b71c",
+      "nickname": "한민",
+      "scope": "weekly:2026-W48",
       "profit": 0
     }
   ]
