@@ -61,6 +61,12 @@
       "nickname": "주한",
       "scope": "group:45861465-db95-4f6c-bd73-2ae8667020ca",
       "profit": 1529.46
+    },
+    {
+      "id": "d2db8d45-686d-452c-aeed-576f88533635",
+      "nickname": "풀매수",
+      "scope": "group:45861465-db95-4f6c-bd73-2ae8667020ca",
+      "profit": 0
     }
   ]
 }
