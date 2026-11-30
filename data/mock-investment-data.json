@@ -31,6 +31,12 @@
       "nickname": "한민",
       "scope": "weekly:2026-W48",
       "profit": 6.6
+    },
+    {
+      "id": "17f56436-b5ff-42b0-af30-c8744718d5e1",
+      "nickname": "1327",
+      "scope": "group:45861465-db95-4f6c-bd73-2ae8667020ca",
+      "profit": 0
     }
   ]
 }
